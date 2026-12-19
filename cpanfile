@@ -1,4 +1,4 @@
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 requires 'Crypt::SysRandom';
 requires 'Amon2::Util';
 

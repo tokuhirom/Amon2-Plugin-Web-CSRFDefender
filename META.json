@@ -44,7 +44,7 @@
          "requires" : {
             "Amon2::Util" : "0",
             "Crypt::SysRandom" : "0",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          }
       },
       "test" : {
