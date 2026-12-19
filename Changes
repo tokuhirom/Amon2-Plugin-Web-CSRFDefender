@@ -2,6 +2,8 @@ Revision history for Perl extension Amon2-Plugin-Web-CSRFDefender
 
 {{$NEXT}}
 
+    - Moved CI from Travis CI to GitHub Actions (Actions pinned by commit SHA).
+
 7.04 2026-03-01T00:38:17Z
 
     - Use Crypt::SysRandom instead of reading /dev/urandom directly.
